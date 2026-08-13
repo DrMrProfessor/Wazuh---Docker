@@ -63,7 +63,7 @@ User → Browser
   `https://<local-ip>:5601` (or mapped dashboard port)
 
 - Remote Dashboard:  
-  `http://wazuh.schmungus.site`
+  `http://wazuh.sidequesting.dev`
 
 Access is restricted via Cloudflare and Wazuh authentication.
 
